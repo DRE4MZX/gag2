@@ -1,0 +1,62 @@
+[
+  {
+    "DisplayName": "Raccoon",
+    "Rarity": "Super",
+    "BasePrice": 5000000
+  },
+  {
+    "DisplayName": "Monkey",
+    "Rarity": "Mythic",
+    "BasePrice": 1000000
+  },
+  {
+    "DisplayName": "Robin",
+    "Rarity": "Legendary",
+    "BasePrice": 75000
+  },
+  {
+    "DisplayName": "Frog",
+    "Rarity": "Common",
+    "BasePrice": 10000
+  },
+  {
+    "DisplayName": "Bunny",
+    "Rarity": "Common",
+    "BasePrice": 20000
+  },
+  {
+    "DisplayName": "Deer",
+    "Rarity": "Rare",
+    "BasePrice": 50000
+  },
+  {
+    "DisplayName": "Owl",
+    "Rarity": "Uncommon",
+    "BasePrice": 25000
+  },
+  {
+    "DisplayName": "Bee",
+    "Rarity": "Legendary",
+    "BasePrice": 1000000
+  },
+  {
+    "DisplayName": "Unicorn",
+    "Rarity": "Mythic",
+    "BasePrice": 4000000
+  },
+  {
+    "DisplayName": "Black Dragon",
+    "Rarity": "Super",
+    "BasePrice": 1000000
+  },
+  {
+    "DisplayName": "Ice Serpent",
+    "Rarity": "Super",
+    "BasePrice": 20000000
+  },
+  {
+    "DisplayName": "Golden Dragonfly",
+    "Rarity": "Mythic",
+    "BasePrice": 3000000
+  }
+]
